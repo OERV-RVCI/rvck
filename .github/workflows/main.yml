@@ -9,11 +9,15 @@ on:
     types: [created]
 
 jobs:
-  rvck-ci:
-    permissions:
-      issues: write
-      pull-requests: write
-    uses: OERV-RVCI/RVCK-RAVA/.github/workflows/rvck-actions.yml@add-initramfs-rootfs-build
-    secrets:
-      LAVA_TOKEN: ${{ secrets.LAVA_TOKEN }}
-      RSYNC_PASSPHRASE: ${{ secrets.RSYNC_PASSPHRASE }}
+  show-info:
+    runs-on: ubuntu-24.04
+    steps:
+      - run: echo "${{ toJson(github) }}"
+  # rvck-ci:
+  #   permissions:
+  #     issues: write
+  #     pull-requests: write
+  #   uses: OERV-RVCI/RVCK-RAVA/.github/workflows/rvck-actions.yml@add-initramfs-rootfs-build
+  #   secrets:
+  #     LAVA_TOKEN: ${{ secrets.LAVA_TOKEN }}
+  #     RSYNC_PASSPHRASE: ${{ secrets.RSYNC_PASSPHRASE }}
