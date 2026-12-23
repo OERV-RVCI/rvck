@@ -7,6 +7,9 @@ on:
     types: [opened,reopened]
   issue_comment:
     types: [created]
+  push:
+    tags:
+      - v*
 
 jobs:
   show-info:
