@@ -23,6 +23,7 @@ jobs:
     permissions:
       issues: write
       pull-requests: write
+      actions: write
     uses: OERV-RVCI/RVCK-RAVA/.github/workflows/rvck-actions.yml@update_latest
     secrets:
       LAVA_TOKEN: ${{ secrets.LAVA_TOKEN }}
